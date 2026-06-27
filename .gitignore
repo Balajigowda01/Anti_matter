@@ -1,0 +1,28 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv
+pip-log.txt
+*.log
+.DS_Store
+
+# Temporary scratch scripts
+fix*.py
+check_*.py
+
+# Local simulation logs
+logs/instrument_health.json
+logs/
+
+# Ignore raw/processed data to prevent Git index errors and exceeding GitHub limits
+data/
+data/raw/
+data/processed/
+demo/demo_events/*.parquet
+demo/demo_events/*.json
+demo/instrument_health.json
+logs/instrument_health.json

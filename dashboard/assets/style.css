@@ -1,0 +1,13 @@
+
+.dash-graph {
+    width: 100% !important;
+}
+
+.card {
+    height: 100%;
+}
+
+/* Prevent horizontal scroll */
+body {
+    overflow-x: hidden;
+}
